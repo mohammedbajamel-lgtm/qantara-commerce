@@ -1,0 +1,9 @@
+.local-node
+.local-browsers
+qa-screenshots
+test-results
+playwright-report
+tests
+playwright.config.ts
+.next
+node_modules
